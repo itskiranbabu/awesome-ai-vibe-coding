@@ -100,6 +100,8 @@
 - [Napkins.dev](https://www.napkins.dev/) - Screenshot to code conversion
 - [HeroUI Chat](https://heroui.chat/) - Generate beautiful apps
 - [Google AI Studio](https://aistudio.google.com/) - Experiment with Gemini
+- [NextReset](https://nextreset.ai/) - Independent Codex reset-history tracker with official incident sources and a browser-local personal reset timer
+
 
 ---
 
