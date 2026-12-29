@@ -243,6 +243,7 @@
 
 - [Codecademy AI Courses](https://www.codecademy.com/catalog/subject/artificial-intelligence) - Interactive AI learning
 - [DataCamp AI Track](https://www.datacamp.com/blog/how-to-learn-ai) - Complete AI learning path
+- [DSH Explore](https://dshapp.ai/templates) - Hands-on AI coding exercises with interactive prototypes, editable prompts and sample sales data.
 - [Kaggle Learn](https://www.kaggle.com/learn) - Practical ML tutorials
 
 ### 🎯 Specialized Topics
